@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160">
+  <rect width="160" height="160" rx="22" fill="#eef6ff"/>
+  <path d="M42 104l23-28 18 21 13-16 22 23H42z" fill="#075dff" opacity="0.75"/>
+  <circle cx="58" cy="58" r="11" fill="#05d9e8"/>
+  <rect x="28" y="34" width="104" height="92" rx="12" fill="none" stroke="#075dff" stroke-width="6"/>
+  <text x="80" y="146" text-anchor="middle" font-family="Arial" font-size="13" fill="#061b54">Sem imagem</text>
+</svg>
